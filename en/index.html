@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BridgeDesk — Cross the screen edge to reach the next computer</title>
-<meta name="description" content="One keyboard and mouse for your Mac and your Windows PC. Move the cursor past the edge of the screen, and your typing and clipboard move to the next computer with it.">
+<meta name="description" content="One keyboard and mouse for your Mac, Windows PC, and Linux machine. Move the cursor past the edge of the screen, and your typing and clipboard move to the next computer with it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
@@ -123,7 +123,7 @@
   /* art: keys */
   .keys-art { display: grid; gap: 14px; justify-items: center; }
   .keys-art .row { display: flex; align-items: center; gap: 8px; }
-  .keys-art .os { width: 56px; font-size: 10px; font-weight: 700; color: var(--muted); text-align: right; }
+  .keys-art .os { width: 68px; font-size: 10px; font-weight: 700; color: var(--muted); text-align: right; }
   .keys-art .arr { color: var(--sky); font-weight: 800; }
 
   /* art: discovery */
@@ -222,7 +222,7 @@
       <svg width="46" height="46" viewBox="0 0 46 46" fill="none"><rect x="4" y="11" width="17" height="24" rx="4" fill="#fff"/><rect x="25" y="14" width="17" height="18" rx="4" fill="#fff" fill-opacity=".72"/><path d="M17 23h12m0 0-4-4m4 4-4 4" stroke="#1b81ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </div>
     <div class="wordmark">BridgeDesk</div>
-    <p class="tagline">For people who go back and forth between Mac and Windows</p>
+    <p class="tagline">For people who go back and forth across Mac, Windows, and Linux</p>
     <h1><span class="nb">Cross the screen edge</span><br><span class="nb">to reach the next computer</span></h1>
     <div class="cta" id="download">
       <a class="btn btn-dark" data-dl="mac" href="https://github.com/CoffeeKumazaki/bridgedesk/releases/latest/download/BridgeDesk-macos-universal.zip">
@@ -232,6 +232,10 @@
       <a class="btn btn-dark" data-dl="win" href="https://github.com/CoffeeKumazaki/bridgedesk/releases/latest/download/BridgeDesk-windows-x64.exe">
         <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M0 2l5.7-.8v5.5H0zM6.4 1.1L14 0v6.7H6.4zM0 7.3h5.7v5.5L0 12zM6.4 7.3H14V14l-7.6-1.1z"/></svg>
         Download for Windows
+      </a>
+      <a class="btn btn-dark" data-dl="linux" href="https://github.com/CoffeeKumazaki/bridgedesk/releases/latest/download/BridgeDesk-linux-x64.tar.gz">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.2" y="2.2" width="13.6" height="11.6" rx="2.6" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 6l2.4 2-2.4 2M8.4 10h3.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download for Linux
       </a>
     </div>
     <p class="fine">Free · No account · Same LAN or over Tailscale</p>
@@ -270,11 +274,11 @@
         <div class="art" aria-hidden="true">
           <div class="keys-art">
             <div class="row"><span class="os">Mac</span><kbd class="blue">⌘</kbd><kbd>C</kbd></div>
-            <div class="row"><span class="os">Windows</span><kbd class="blue">Ctrl</kbd><kbd>V</kbd></div>
+            <div class="row"><span class="os">Win / Linux</span><kbd class="blue">Ctrl</kbd><kbd>V</kbd></div>
           </div>
         </div>
         <h3>Your fingers stay where they are</h3>
-        <p>When you control Windows from a Mac, <kbd class="mini">⌘</kbd> and <kbd class="mini">Ctrl</kbd> swap places. No shortcuts to relearn</p>
+        <p>When you move between a Mac and Windows or Linux, <kbd class="mini">⌘</kbd> and <kbd class="mini">Ctrl</kbd> swap places. No shortcuts to relearn</p>
       </div>
       <div class="card">
         <div class="art" aria-hidden="true">
@@ -322,7 +326,7 @@
         <div class="keys" aria-label="Control + Option + Escape">
           <kbd>Ctrl</kbd><kbd>⌥</kbd><kbd>Esc</kbd>
         </div>
-        <p class="or">On Windows, Ctrl + Alt + Esc</p>
+        <p class="or">On Windows and Linux, Ctrl + Alt + Esc</p>
         <div class="heart">
           <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M2 15h6l3-7 5 13 3-6h7" stroke="#4fb6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <div>If the connection drops for 1.5 seconds, control comes back automatically<small>Held keys are released too, so nothing stays stuck down</small></div>
@@ -350,7 +354,7 @@
     <div class="faq">
       <details>
         <summary>Which operating systems does it support?</summary>
-        <p>macOS and Windows. Besides Mac ⇔ Windows, it also works Mac to Mac and Windows to Windows.</p>
+        <p>macOS, Windows, and Linux (X11 and Wayland). You can mix any of them or connect two computers running the same OS.</p>
       </details>
       <details>
         <summary>Can it connect to a computer somewhere else?</summary>
@@ -358,15 +362,15 @@
       </details>
       <details>
         <summary>Can I send large files?</summary>
-        <p>Yes. Copy in Finder or File Explorer, then paste on the other screen. You can send whole folders, and there is no size limit (the receiving computer needs enough free space). Large transfers show their progress in a corner of the screen, and you can cancel them midway.</p>
+        <p>Yes. Copy in Finder, File Explorer, or your Linux file manager, then paste on the other screen. You can send whole folders, and there is no size limit (the receiving computer needs enough free space). Large transfers show their progress in a corner of the screen, and you can cancel them midway.</p>
       </details>
       <details>
-        <summary>Is there any setup on a Mac?</summary>
-        <p>To control the keyboard and mouse, BridgeDesk needs permission under System Settings › Privacy &amp; Security › Accessibility. The app walks you through it on first launch.</p>
+        <summary>Is any setup needed on first launch?</summary>
+        <p>On a Mac, BridgeDesk needs permission under System Settings › Privacy &amp; Security › Accessibility. On Linux (Wayland), it asks once for input device access. The app walks you through both on first launch. Windows and Linux (X11) need no extra setup.</p>
       </details>
       <details>
         <summary>What if the cursor doesn’t come back?</summary>
-        <p>Press Ctrl + Option + Esc on a Mac or Ctrl + Alt + Esc on Windows to return to your own screen right away. If the connection drops, control also comes back automatically after 1.5 seconds.</p>
+        <p>Press Ctrl + Option + Esc on a Mac, or Ctrl + Alt + Esc on Windows or Linux, to return to your own screen right away. If the connection drops, control also comes back automatically after 1.5 seconds.</p>
       </details>
       <details>
         <summary>What if I see a warning the first time I open it?</summary>
@@ -384,7 +388,7 @@
       <a class="btn btn-dark" data-dl="auto" href="https://github.com/CoffeeKumazaki/bridgedesk/releases/latest">Download</a>
       <a class="btn btn-soft" href="https://github.com/CoffeeKumazaki/bridgedesk/releases">Release notes</a>
     </div>
-    <p class="fine">macOS 12 or later · Windows</p>
+    <p class="fine">macOS 12 or later · Windows · Linux</p>
   </section>
 </main>
 
@@ -414,6 +418,7 @@
       mac: "BridgeDesk-macos-universal.zip",
       win: "BridgeDesk-windows-x64.exe",
       winArm: "BridgeDesk-windows-arm64.exe",
+      linux: "BridgeDesk-linux-x64.tar.gz",
     };
     const point = (selector, file) => {
       document.querySelectorAll(selector).forEach((a) => { a.href = base + file; });
@@ -421,6 +426,7 @@
     const ua = navigator.userAgent;
     const os = /Windows/.test(ua) ? "win"
       : /Macintosh|Mac OS X/.test(ua) && !/iPhone|iPad/.test(ua) ? "mac"
+      : /Linux/.test(ua) && !/Android/.test(ua) ? "linux"
       : null;
     if (os) point('[data-dl="auto"]', files[os]);
 

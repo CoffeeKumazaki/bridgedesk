@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BridgeDesk — 画面の端を越えるだけで、隣のパソコンへ</title>
-<meta name="description" content="1組のキーボードとマウスで、Mac も Windows も。カーソルを画面の端へ運ぶと、入力もクリップボードも一緒に隣のパソコンへ移ります。">
+<meta name="description" content="1組のキーボードとマウスで、Mac も Windows も Linux も。カーソルを画面の端へ運ぶと、入力もクリップボードも一緒に隣のパソコンへ移ります。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
@@ -123,7 +123,7 @@
   /* art: keys */
   .keys-art { display: grid; gap: 14px; justify-items: center; }
   .keys-art .row { display: flex; align-items: center; gap: 8px; }
-  .keys-art .os { width: 56px; font-size: 10px; font-weight: 700; color: var(--muted); text-align: right; }
+  .keys-art .os { width: 68px; font-size: 10px; font-weight: 700; color: var(--muted); text-align: right; }
   .keys-art .arr { color: var(--sky); font-weight: 800; }
 
   /* art: discovery */
@@ -222,7 +222,7 @@
       <svg width="46" height="46" viewBox="0 0 46 46" fill="none"><rect x="4" y="11" width="17" height="24" rx="4" fill="#fff"/><rect x="25" y="14" width="17" height="18" rx="4" fill="#fff" fill-opacity=".72"/><path d="M17 23h12m0 0-4-4m4 4-4 4" stroke="#1b81ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </div>
     <div class="wordmark">BridgeDesk</div>
-    <p class="tagline">Mac と Windows を行ったり来たりするニンゲンのための</p>
+    <p class="tagline">Mac と Windows と Linux を行ったり来たりする人のための</p>
     <h1><span class="nb">画面の端を越えるだけで、</span><br><span class="nb">隣のパソコンへ</span></h1>
     <div class="cta" id="download">
       <a class="btn btn-dark" data-dl="mac" href="https://github.com/CoffeeKumazaki/bridgedesk/releases/latest/download/BridgeDesk-macos-universal.zip">
@@ -232,6 +232,10 @@
       <a class="btn btn-dark" data-dl="win" href="https://github.com/CoffeeKumazaki/bridgedesk/releases/latest/download/BridgeDesk-windows-x64.exe">
         <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M0 2l5.7-.8v5.5H0zM6.4 1.1L14 0v6.7H6.4zM0 7.3h5.7v5.5L0 12zM6.4 7.3H14V14l-7.6-1.1z"/></svg>
         Windows 版
+      </a>
+      <a class="btn btn-dark" data-dl="linux" href="https://github.com/CoffeeKumazaki/bridgedesk/releases/latest/download/BridgeDesk-linux-x64.tar.gz">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.2" y="2.2" width="13.6" height="11.6" rx="2.6" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 6l2.4 2-2.4 2M8.4 10h3.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Linux 版
       </a>
     </div>
     <p class="fine">無料 · アカウント不要 · 同じ LAN でも Tailscale 越しでも</p>
@@ -270,11 +274,11 @@
         <div class="art" aria-hidden="true">
           <div class="keys-art">
             <div class="row"><span class="os">Mac</span><kbd class="blue">⌘</kbd><kbd>C</kbd></div>
-            <div class="row"><span class="os">Windows</span><kbd class="blue">Ctrl</kbd><kbd>V</kbd></div>
+            <div class="row"><span class="os">Win / Linux</span><kbd class="blue">Ctrl</kbd><kbd>V</kbd></div>
           </div>
         </div>
         <h3>指はいつもの場所のまま</h3>
-        <p>Mac から Windows を操作するときは <kbd class="mini">⌘</kbd> と <kbd class="mini">Ctrl</kbd> を入れ替え。ショートカットを覚え直さなくていい</p>
+        <p>Mac と Windows / Linux を行き来するときは <kbd class="mini">⌘</kbd> と <kbd class="mini">Ctrl</kbd> を入れ替え。ショートカットを覚え直さなくていい</p>
       </div>
       <div class="card">
         <div class="art" aria-hidden="true">
@@ -322,7 +326,7 @@
         <div class="keys" aria-label="Control + Option + Escape">
           <kbd>Ctrl</kbd><kbd>⌥</kbd><kbd>Esc</kbd>
         </div>
-        <p class="or">Windows では Ctrl + Alt + Esc</p>
+        <p class="or">Windows / Linux では Ctrl + Alt + Esc</p>
         <div class="heart">
           <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M2 15h6l3-7 5 13 3-6h7" stroke="#4fb6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <div>通信が 1.5 秒途切れたら、自動で手元に戻ります<small>押しっぱなしのキーも離すので、キーが入りっぱなしになりません</small></div>
@@ -350,7 +354,7 @@
     <div class="faq">
       <details>
         <summary>どの OS で使えますか？</summary>
-        <p>macOS と Windows です。Mac ⇔ Windows だけでなく、Mac どうし、Windows どうしでも使えます。</p>
+        <p>macOS、Windows、Linux（X11 / Wayland）です。異なる OS の組み合わせはもちろん、同じ OS どうしでも使えます。</p>
       </details>
       <details>
         <summary>離れた場所のパソコンともつながりますか？</summary>
@@ -358,15 +362,15 @@
       </details>
       <details>
         <summary>大きなファイルも送れますか？</summary>
-        <p>送れます。Finder やエクスプローラーでコピーして、相手の画面で貼り付けるだけです。フォルダごとでも送れて、サイズの上限はありません（相手のパソコンに空き容量が必要です）。大きなファイルは画面の隅に進み具合が出て、途中でやめることもできます。</p>
+        <p>送れます。Finder やエクスプローラー、Linux のファイルマネージャーでコピーして、相手の画面で貼り付けるだけです。フォルダごとでも送れて、サイズの上限はありません（相手のパソコンに空き容量が必要です）。大きなファイルは画面の隅に進み具合が出て、途中でやめることもできます。</p>
       </details>
       <details>
-        <summary>Mac で最初に必要な設定はありますか？</summary>
-        <p>キーボードとマウスを操作するために「システム設定 › プライバシーとセキュリティ › アクセシビリティ」の許可が必要です。初回起動時にアプリが案内します。</p>
+        <summary>最初に必要な設定はありますか？</summary>
+        <p>Mac では「システム設定 › プライバシーとセキュリティ › アクセシビリティ」、Linux（Wayland）では入力デバイスの操作許可が必要です。どちらも初回起動時にアプリが案内します。Windows と Linux（X11）では不要です。</p>
       </details>
       <details>
         <summary>カーソルが戻ってこなくなったら？</summary>
-        <p>Mac では Ctrl + Option + Esc、Windows では Ctrl + Alt + Esc を押すと、すぐに自分の画面へ戻ります。通信が途切れたときも 1.5 秒で自動的に戻ります。</p>
+        <p>Mac では Ctrl + Option + Esc、Windows / Linux では Ctrl + Alt + Esc を押すと、すぐに自分の画面へ戻ります。通信が途切れたときも 1.5 秒で自動的に戻ります。</p>
       </details>
       <details>
         <summary>初めて開くときに警告が出たら？</summary>
@@ -384,7 +388,7 @@
       <a class="btn btn-dark" data-dl="auto" href="https://github.com/CoffeeKumazaki/bridgedesk/releases/latest">ダウンロード</a>
       <a class="btn btn-soft" href="https://github.com/CoffeeKumazaki/bridgedesk/releases">リリースノート</a>
     </div>
-    <p class="fine">macOS 12 以降 · Windows</p>
+    <p class="fine">macOS 12 以降 · Windows · Linux</p>
   </section>
 </main>
 
@@ -414,6 +418,7 @@
       mac: "BridgeDesk-macos-universal.zip",
       win: "BridgeDesk-windows-x64.exe",
       winArm: "BridgeDesk-windows-arm64.exe",
+      linux: "BridgeDesk-linux-x64.tar.gz",
     };
     const point = (selector, file) => {
       document.querySelectorAll(selector).forEach((a) => { a.href = base + file; });
@@ -421,6 +426,7 @@
     const ua = navigator.userAgent;
     const os = /Windows/.test(ua) ? "win"
       : /Macintosh|Mac OS X/.test(ua) && !/iPhone|iPad/.test(ua) ? "mac"
+      : /Linux/.test(ua) && !/Android/.test(ua) ? "linux"
       : null;
     if (os) point('[data-dl="auto"]', files[os]);
 
