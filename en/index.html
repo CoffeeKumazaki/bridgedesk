@@ -11,19 +11,19 @@
 <style>
   :root {
     --page: #fcfeff;
-    --body: #080d12;
-    --body-lighter: #3b4043;
+    --body: #14213a;
+    --body-lighter: #3d4a63;
     --muted: rgba(0, 15, 30, .64);
     --muted-strong: rgba(0, 15, 30, .68);
     --surface: rgba(0, 30, 53, .06);
     --surface-strong: rgba(0, 30, 53, .09);
-    --primary: #1b81ff;
-    --primary-text: #0a5fc4;
-    --sky: #00a6ff;
-    --frame: #e7f7ff;
-    --pale: #eef8ff;
-    --pale-2: #daf0ff;
-    --dark: #1a1d21;
+    --primary: #2f66d8;
+    --primary-text: #2552b3;
+    --sky: #5b8fe8;
+    --frame: #e6ecf7;
+    --pale: #f0f3f9;
+    --pale-2: #dde6f6;
+    --dark: #0f1a30;
     --font: "LINE Seed JP", BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", system-ui, sans-serif;
     --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
     --page-width: min(1120px, calc(100% - 40px));
@@ -50,7 +50,7 @@
   }
   .btn:active { transform: scale(.97); }
   .btn-dark { background: var(--body); color: #fff; }
-  .btn-dark:hover { background: #262e35; }
+  .btn-dark:hover { background: #24365a; }
   .btn-soft { background: var(--surface); color: var(--body); }
   .btn-soft:hover { background: var(--surface-strong); }
   .btn-sm { height: 36px; padding: 0 16px; font-size: 13px; }
@@ -59,13 +59,13 @@
   .hero { padding-top: clamp(40px, 7vw, 72px); text-align: center; }
   .app-icon {
     width: 84px; height: 84px; margin: 0 auto; border-radius: 22px;
-    background: linear-gradient(160deg, #3fb6ff, #1b81ff 70%);
-    box-shadow: 0 1px 1px rgba(0, 6, 16, .08), 0 10px 24px -8px rgba(27, 129, 255, .55), inset 0 1px 0 rgba(255,255,255,.35);
+    background: linear-gradient(160deg, #2c4c8f, #14213a 75%);
+    box-shadow: 0 1px 1px rgba(0, 6, 16, .08), 0 10px 24px -8px rgba(20, 33, 58, .5), inset 0 1px 0 rgba(255,255,255,.35);
     display: grid; place-items: center;
   }
   .wordmark {
     margin-top: 14px; font-size: 30px; font-weight: 800; letter-spacing: -.02em;
-    background: linear-gradient(90deg, #1b81ff, #00a6ff 55%, #3dc7c0);
+    background: linear-gradient(90deg, #14213a, #2f66d8);
     -webkit-background-clip: text; background-clip: text; color: transparent;
   }
   .tagline { margin-top: 20px; font-size: clamp(14px, 1.6vw, 17px); font-weight: 700; color: var(--muted-strong); }
@@ -102,7 +102,7 @@
     box-shadow: 0 0 0 1px rgba(0, 30, 53, .12), 0 2px 0 rgba(0, 30, 53, .12);
   }
   kbd.mini { min-width: 0; height: 20px; padding: 0 6px; border-radius: 6px; font-size: 11px; vertical-align: 1px; box-shadow: 0 0 0 1px rgba(0, 30, 53, .14); }
-  kbd.blue { background: var(--primary); color: #fff; box-shadow: 0 2px 0 #0f5fc4; }
+  kbd.blue { background: var(--primary); color: #fff; box-shadow: 0 2px 0 #2149a0; }
 
   /* art: ratio */
   .ratio-art { position: relative; width: 100%; max-width: 250px; height: 130px; }
@@ -114,8 +114,8 @@
   /* art: clipboard */
   .clip-art { display: grid; gap: 8px; width: 100%; max-width: 240px; }
   .clip-art .panel { display: flex; align-items: center; gap: 10px; padding: 10px 12px; font-size: 12px; font-weight: 700; }
-  .fico { flex: none; display: grid; place-items: center; width: 36px; height: 28px; border-radius: 6px; background: #8b6cf0; color: #fff; font: 800 9px/1 var(--font); letter-spacing: .04em; }
-  .thumb { flex: none; width: 36px; height: 28px; border-radius: 6px; background: linear-gradient(135deg, #8fd3ff, #ffd36e); }
+  .fico { flex: none; display: grid; place-items: center; width: 36px; height: 28px; border-radius: 6px; background: #5a6f9c; color: #fff; font: 800 9px/1 var(--font); letter-spacing: .04em; }
+  .thumb { flex: none; width: 36px; height: 28px; border-radius: 6px; background: linear-gradient(135deg, #9db9ee, #f3cf86); }
   .tag { flex: none; white-space: nowrap; margin-left: auto; padding: 2px 8px; border-radius: 999px; background: var(--pale-2); color: var(--primary-text); font-size: 10px; }
   .clip-art .row2 { margin-left: 22px; }
   .clip-art .name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -154,11 +154,11 @@
   .dark-wrap { margin-top: clamp(96px, 12vw, 144px); color: #f2f8ff; }
   .wave { display: block; width: 100%; height: 28px; }
   .dark { background: var(--dark); padding: clamp(64px, 9vw, 112px) 0; text-align: center; }
-  .dark .kicker { color: #4fb6ff; }
+  .dark .kicker { color: #8db8ff; }
   .dark h2 { margin-top: 8px; font-size: clamp(26px, 3.4vw, 38px); }
   .dark p { max-width: 30em; margin: 16px auto 0; font-size: 14.5px; color: rgba(220, 236, 255, .7); }
   .dark .keys { display: flex; justify-content: center; gap: 10px; margin-top: 36px; }
-  .dark kbd { min-width: 64px; height: 56px; font-size: 16px; border-radius: 12px; background: #262b31; color: #f2f8ff; box-shadow: 0 0 0 1px rgba(220,236,255,.12), 0 3px 0 rgba(0,0,0,.6); }
+  .dark kbd { min-width: 64px; height: 56px; font-size: 16px; border-radius: 12px; background: #1d2d4f; color: #f2f8ff; box-shadow: 0 0 0 1px rgba(220,236,255,.12), 0 3px 0 rgba(0,0,0,.6); }
   .dark .or { margin-top: 12px; font-size: 12px; color: rgba(220, 236, 255, .6); }
   .heart {
     display: inline-flex; align-items: center; gap: 12px; margin-top: 40px; padding: 14px 20px;
@@ -219,10 +219,10 @@
 <main>
   <header class="hero page">
     <div class="app-icon" aria-hidden="true">
-      <svg width="46" height="46" viewBox="0 0 46 46" fill="none"><rect x="4" y="11" width="17" height="24" rx="4" fill="#fff"/><rect x="25" y="14" width="17" height="18" rx="4" fill="#fff" fill-opacity=".72"/><path d="M17 23h12m0 0-4-4m4 4-4 4" stroke="#1b81ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg width="46" height="46" viewBox="0 0 46 46" fill="none"><rect x="4" y="11" width="17" height="24" rx="4" fill="#fff"/><rect x="25" y="14" width="17" height="18" rx="4" fill="#fff" fill-opacity=".72"/><path d="M17 23h12m0 0-4-4m4 4-4 4" stroke="#2f66d8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </div>
     <div class="wordmark">BridgeDesk</div>
-    <p class="tagline">For people who go back and forth across Mac, Windows, and Linux</p>
+    <p class="tagline">One keyboard and mouse for Mac, Windows, and Linux</p>
     <h1><span class="nb">Cross the screen edge</span><br><span class="nb">to reach the next computer</span></h1>
     <div class="cta" id="download">
       <a class="btn btn-dark" data-dl="mac" href="https://github.com/CoffeeKumazaki/bridgedesk/releases/latest/download/BridgeDesk-macos-universal.zip">
@@ -246,8 +246,8 @@
   </header>
 
   <section class="page motto" id="features">
-    <p class="kicker"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/></svg>The BridgeDesk way</p>
-    <h2><span class="nb">Keep your hands where they are.</span> <span class="nb">Just move the cursor</span></h2>
+    <p class="kicker"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/></svg>Features</p>
+    <h2><span class="nb">Take your Mac’s cursor</span> <span class="nb">straight into Windows</span></h2>
     <div class="grid">
       <div class="card">
         <div class="art" aria-hidden="true">
@@ -256,19 +256,19 @@
             <span class="pin"></span>
           </div>
         </div>
-        <h3>Different resolutions, still a straight line</h3>
-        <p>BridgeDesk remembers how far up the edge the cursor left, and brings it in at the same height on the other screen</p>
+        <h3>Land on the next screen without hunting for the cursor</h3>
+        <p>It shows up at the height it left, even when the screens differ in size or resolution</p>
       </div>
       <div class="card">
         <div class="art" aria-hidden="true">
           <div class="clip-art">
-            <div class="panel">1 Market St, San Francisco<span class="tag">Text</span></div>
+            <div class="panel">Meeting moved to 3 pm<span class="tag">Text</span></div>
             <div class="panel row2"><span class="thumb"></span><span class="name">screenshot.png</span><span class="tag">Image</span></div>
             <div class="panel"><span class="fico">ZIP</span><span class="name">photo-shoot.zip</span><span class="tag">File</span></div>
           </div>
         </div>
-        <h3>Copy here, paste there</h3>
-        <p>Text, images, files and folders, in both directions. Large files show their progress in a corner of the screen</p>
+        <h3>Copy on your Mac, paste in Windows</h3>
+        <p>Or the other way around, with text, images, or whole folders. Large files show their progress in a corner of the screen</p>
       </div>
       <div class="card">
         <div class="art" aria-hidden="true">
@@ -277,8 +277,8 @@
             <div class="row"><span class="os">Win / Linux</span><kbd class="blue">Ctrl</kbd><kbd>V</kbd></div>
           </div>
         </div>
-        <h3>Your fingers stay where they are</h3>
-        <p>When you move between a Mac and Windows or Linux, <kbd class="mini">⌘</kbd> and <kbd class="mini">Ctrl</kbd> swap places. No shortcuts to relearn</p>
+        <h3>On Windows, your fingers still press ⌘C</h3>
+        <p>Between a Mac and Windows or Linux, <kbd class="mini">⌘</kbd> and <kbd class="mini">Ctrl</kbd> swap places, so you copy and save with the same fingers</p>
       </div>
       <div class="card">
         <div class="art" aria-hidden="true">
@@ -290,8 +290,8 @@
             </div>
           </div>
         </div>
-        <h3>Finds itself on the same LAN</h3>
-        <p>Computers on the same LAN find each other automatically. Far apart over Tailscale or similar? Enter the other address to connect</p>
+        <h3>Your other computer is found automatically</h3>
+        <p>Computers on the same LAN appear in a list, so you just pick one. Over Tailscale or similar, enter the address instead</p>
       </div>
       <div class="card">
         <div class="art" aria-hidden="true">
@@ -301,8 +301,8 @@
             <p class="ok">● Paired</p>
           </div>
         </div>
-        <h3>Six digits, just once</h3>
-        <p>The first time, type the code shown into the other computer. After that, they connect on their own</p>
+        <h3>Install, type six digits, and you’re connected</h3>
+        <p>Enter the number from one screen on the other computer. No account needed, and from then on they connect automatically</p>
       </div>
       <div class="card">
         <div class="art auto-art" aria-hidden="true">
@@ -310,40 +310,40 @@
             <div class="toggle-row">Launch at login<span class="toggle"></span></div>
           </div>
         </div>
-        <h3>Then forget about it</h3>
-        <p>Turn on “Launch at login” and BridgeDesk starts in the background each time you log in, waiting quietly in the menu bar or system tray</p>
+        <h3>Log in, and you can already cross over</h3>
+        <p>Turn on “Launch at login” and BridgeDesk is waiting in the menu bar or system tray, with no app to open</p>
       </div>
     </div>
   </section>
 
   <div class="dark-wrap">
-    <svg class="wave" viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28V14c60-6 120 4 180 2s110-12 170-10 120 12 180 10 110-10 170-9 130 11 190 9 110-12 170-11 120 9 180 8 100-7 200-4V28z" fill="#1a1d21"/></svg>
+    <svg class="wave" viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28V14c60-6 120 4 180 2s110-12 170-10 120 12 180 10 110-10 170-9 130 11 190 9 110-12 170-11 120 9 180 8 100-7 200-4V28z" fill="#0f1a30"/></svg>
     <div class="dark">
       <div class="page">
-        <p class="kicker"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/></svg>The BridgeDesk way</p>
-        <h2><span class="nb">Lost the cursor?</span> <span class="nb">Bring it right back</span></h2>
-        <p>Whatever state things are in, these keys return control to your own screen</p>
+        <p class="kicker"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/></svg>If something goes wrong</p>
+        <h2><span class="nb">Can’t find the cursor?</span> <span class="nb">Three keys bring it home</span></h2>
+        <p>Press them and carry on working on your own screen</p>
         <div class="keys" aria-label="Control + Option + Escape">
           <kbd>Ctrl</kbd><kbd>⌥</kbd><kbd>Esc</kbd>
         </div>
         <p class="or">On Windows and Linux, Ctrl + Alt + Esc</p>
         <div class="heart">
-          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M2 15h6l3-7 5 13 3-6h7" stroke="#4fb6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M2 15h6l3-7 5 13 3-6h7" stroke="#8db8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <div>If the connection drops for 1.5 seconds, control comes back automatically<small>Held keys are released too, so nothing stays stuck down</small></div>
         </div>
       </div>
     </div>
-    <svg class="wave" viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0v14c80 7 140-4 210-2s120 12 180 10 110-10 180-9 120 10 180 9 120-11 190-10 110 10 170 9 120-8 330-7V0z" fill="#1a1d21"/></svg>
+    <svg class="wave" viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0v14c80 7 140-4 210-2s120 12 180 10 110-10 180-9 120 10 180 9 120-11 190-10 110 10 170 9 120-8 330-7V0z" fill="#0f1a30"/></svg>
   </div>
 
   <section class="page motto">
-    <p class="kicker"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/></svg>The BridgeDesk way</p>
-    <h2><span class="nb">Your keystrokes stay</span> <span class="nb">between the two of you</span></h2>
-    <p class="lead">What you type reaches only the computer you paired with</p>
+    <p class="kicker"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="4" width="7" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/></svg>Privacy</p>
+    <h2><span class="nb">Whatever you type,</span> <span class="nb">only your other computer gets it</span></h2>
+    <p class="lead">It is encrypted and sent directly to the computer you paired</p>
     <div class="trust">
-      <div><span class="ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="3" y="8" width="12" height="8" rx="2" fill="#1b81ff"/><path d="M6 8V6a3 3 0 0 1 6 0v2" stroke="#1b81ff" stroke-width="1.8"/></svg></span><b>Encrypted in transit</b><span>Keystrokes, clipboard contents and files are encrypted before they are sent</span></div>
-      <div><span class="ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2l6 2.5v4.5c0 3.6-2.6 6.2-6 7-3.4-.8-6-3.4-6-7V4.5z" fill="#1b81ff"/><path d="M6.5 9l1.8 1.8L11.8 7" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Paired devices only</b><span>Paired computers remember each other and refuse to connect to unknown devices</span></div>
-      <div><span class="ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6.5" stroke="#1b81ff" stroke-width="1.8"/><path d="M2.5 9h13M9 2.5c2 2 2 11 0 13M9 2.5c-2 2-2 11 0 13" stroke="#1b81ff" stroke-width="1.4"/></svg></span><b>No server in between</b><span>Your computers connect directly to each other. No account needed</span></div>
+      <div><span class="ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="3" y="8" width="12" height="8" rx="2" fill="#2f66d8"/><path d="M6 8V6a3 3 0 0 1 6 0v2" stroke="#2f66d8" stroke-width="1.8"/></svg></span><b>Encrypted in transit</b><span>Keystrokes, clipboard contents and files are encrypted before they are sent</span></div>
+      <div><span class="ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2l6 2.5v4.5c0 3.6-2.6 6.2-6 7-3.4-.8-6-3.4-6-7V4.5z" fill="#2f66d8"/><path d="M6.5 9l1.8 1.8L11.8 7" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Paired devices only</b><span>Paired computers remember each other and refuse to connect to unknown devices</span></div>
+      <div><span class="ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6.5" stroke="#2f66d8" stroke-width="1.8"/><path d="M2.5 9h13M9 2.5c2 2 2 11 0 13M9 2.5c-2 2-2 11 0 13" stroke="#2f66d8" stroke-width="1.4"/></svg></span><b>No server in between</b><span>Your computers connect directly to each other. No account needed</span></div>
     </div>
   </section>
 
@@ -362,7 +362,7 @@
       </details>
       <details>
         <summary>Can I send large files?</summary>
-        <p>Yes. Copy in Finder, File Explorer, or your Linux file manager, then paste on the other screen. You can send whole folders, and there is no size limit (the receiving computer needs enough free space). Large transfers show their progress in a corner of the screen, and you can cancel them midway.</p>
+        <p>Yes. Copy in Finder, File Explorer, or your Linux file manager, then paste on the other screen. You can send whole folders, up to 100 MB at a time on the free version and with no limit on BridgeDesk Pro (the receiving computer needs enough free space). Large transfers show their progress in a corner of the screen, and you can cancel them midway.</p>
       </details>
       <details>
         <summary>Is any setup needed on first launch?</summary>
@@ -381,7 +381,7 @@
 
   <section class="page closing">
     <div class="app-icon" aria-hidden="true">
-      <svg width="36" height="36" viewBox="0 0 46 46" fill="none"><rect x="4" y="11" width="17" height="24" rx="4" fill="#fff"/><rect x="25" y="14" width="17" height="18" rx="4" fill="#fff" fill-opacity=".72"/><path d="M17 23h12m0 0-4-4m4 4-4 4" stroke="#1b81ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg width="36" height="36" viewBox="0 0 46 46" fill="none"><rect x="4" y="11" width="17" height="24" rx="4" fill="#fff"/><rect x="25" y="14" width="17" height="18" rx="4" fill="#fff" fill-opacity=".72"/><path d="M17 23h12m0 0-4-4m4 4-4 4" stroke="#2f66d8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </div>
     <h2><span class="nb">One keyboard and mouse</span> <span class="nb">is all you need</span></h2>
     <div class="cta">
